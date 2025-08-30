@@ -1,0 +1,5 @@
+# The compiled binary file
+xss-hunter-pro
+
+# The machine learning data file
+payload_history.json
